@@ -1,0 +1,9 @@
+[submodule "student-registry-eureka-server"]
+	path = student-registry-eureka-server
+	url = https://github.com/Vindya2004/student-registry-eureka-server.git
+[submodule "student-registry-config-server"]
+	path = student-registry-config-server
+	url = https://github.com/Vindya2004/student-registry-config-server.git
+[submodule "student-registry-api-gateway"]
+	path = student-registry-api-gateway
+	url = https://github.com/Vindya2004/student-registry-api-gateway.git
